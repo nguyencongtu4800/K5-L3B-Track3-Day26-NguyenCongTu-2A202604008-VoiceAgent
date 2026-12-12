@@ -57,6 +57,8 @@ học bổng, ký túc xá, tuyển sinh, chương trình kỹ sư/thạc sĩ/ti
 - **Tool** (`src/voice_agent/tools.py`): `search_knowledge(query)` tìm từ khoá có IDF, bỏ dấu
   (`knowledge.py`), trả `found`, `query` và tối đa `KB_TOP_K` mục kèm điểm. Mục dưới
   `KB_MIN_SCORE` bị loại.
+  Mô tả tham số `query` yêu cầu chỉ giữ từ khoá, không thêm tên trường — sửa sau khi CP5 phát
+  hiện LLM gắn "đại học bách khoa hà nội" làm retrieval từ chối sai (`docs/EVALUATION.md` mục 4).
 - **`found=false`**: prompt yêu cầu nói "Xin lỗi, mình chưa có thông tin này trong tài liệu." và
   gợi ý hỏi chủ đề khác. Tool trả `results` rỗng nên LLM không có dữ liệu để dựa vào.
 - **Tránh trả lời ngoài tài liệu**: temperature 0.3; chọn model gọi tool ổn định (`gpt-4.1-mini`
