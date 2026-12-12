@@ -2,7 +2,7 @@
 
 ## Người nộp
 
-- Họ tên và MSSV (hoặc tên nhóm):
+- Họ tên và MSSV: Nguyễn Công Tú - 2A202604008
 - Lớp (L3A / L3B): L3B
 - Domain đã chọn: Quy chế đào tạo Đại học Bách khoa Hà Nội (bản 2025) — trợ lý học vụ cho sinh viên cử nhân
 
@@ -11,7 +11,7 @@
 Dài 1–2 phút, có đủ: một câu trả lời đúng, một câu ngoài phạm vi bị từ chối, một lần ngắt lời bot.
 Đặt quyền *Bất kỳ ai có đường liên kết đều xem được*.
 
-Link video: <dán link Google Drive vào đây>
+Link video: https://drive.google.com/file/d/1gkrfEQEjd8PI1gHB-96g4pX54cg8RxV9/view?usp=sharing
 
 ## Khai báo sử dụng AI
 
